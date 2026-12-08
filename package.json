@@ -1,0 +1,35 @@
+{
+  "name": "word-shadow",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "copy:ort-wasm": "node scripts/copy-ort-wasm.mjs",
+    "download:models": "node scripts/download-models.mjs",
+    "postinstall": "node scripts/copy-ort-wasm.mjs",
+    "dev": "node scripts/copy-ort-wasm.mjs && vite",
+    "build": "node scripts/copy-ort-wasm.mjs && vue-tsc -b && vite build",
+    "preview": "vite preview --port 43123",
+    "sync:android": "npm run build && node scripts/sync-android-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource/libre-baskerville": "^5.2.5",
+    "@fontsource/literata": "^5.2.5",
+    "@fontsource/noto-sans-sc": "^5.2.5",
+    "@fontsource/noto-serif-sc": "^5.2.5",
+    "@fontsource/source-serif-4": "^5.2.5",
+    "@huggingface/transformers": "^4.3.2",
+    "@mintplex-labs/piper-tts-web": "^1.0.5",
+    "@uzen/kokoro-js": "^1.2.4",
+    "onnxruntime-web": "^1.31.1",
+    "vue": "^3.5.44"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.5",
+    "vue-tsc": "^3.3.13"
+  }
+}

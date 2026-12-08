@@ -1,0 +1,3893 @@
+{
+  "meta": {
+    "title": "义务教育英语课程标准（2022年版）小学二级词汇（零基础主题排序）",
+    "source": "《义务教育英语课程标准（2022年版）》附录3：二级词汇表505词，以及单列的数词表、月份星期词汇表",
+    "officialHeadwordCount": 505,
+    "practiceEntryCount": 583,
+    "extraListEntryCount": 77,
+    "notes": "收录二级词汇表全部505个官方词目，另收入课标单列的数词表（基数词含 thousand、million，序数词至 hundredth）及月份、星期词汇表，共77个补充词条。不收录部分地理名称、组织机构缩写、节日与中国文化专有名词、不规则动词表。a/an 计为1个官方词目，练习词拆成 a 和 an 两条（zh 均为「一个」，official 均为 a/an）。ice cream 等多词词目保持一条。保留英式拼写；美式拼写及官方括号注释写入 note，不另计词目。may（情态动词，505词）与 May（月份，单列表）分开。505个官方词目各只出现在一个主题单元；单列表中的数词、月份、星期均为505词表未收录的词，故全部补入独立单元，并用 list 字段标记来源（level2 / numerals / months / weekdays），避免与505词重复导入、重复朗读。单元按零基础路径由易到难主题分组，每单元大约8–20词（星期7词为封闭小类，未再拆）。中文释义由整理者配适合小学的简明义项，一词多义用分号分隔，并非课标原文。"
+  },
+  "units": [
+    {
+      "id": "greetings",
+      "title": "打招呼",
+      "order": 1,
+      "list": "level2",
+      "words": [
+        {
+          "en": "hello",
+          "zh": "你好",
+          "official": "hello",
+          "list": "level2"
+        },
+        {
+          "en": "hi",
+          "zh": "嗨",
+          "official": "hi",
+          "list": "level2"
+        },
+        {
+          "en": "goodbye",
+          "zh": "再见",
+          "official": "goodbye",
+          "list": "level2",
+          "note": "(bye)"
+        },
+        {
+          "en": "yes",
+          "zh": "是的",
+          "official": "yes",
+          "list": "level2"
+        },
+        {
+          "en": "no",
+          "zh": "不",
+          "official": "no",
+          "list": "level2"
+        },
+        {
+          "en": "please",
+          "zh": "请",
+          "official": "please",
+          "list": "level2"
+        },
+        {
+          "en": "thank",
+          "zh": "谢谢",
+          "official": "thank",
+          "list": "level2"
+        },
+        {
+          "en": "sorry",
+          "zh": "对不起",
+          "official": "sorry",
+          "list": "level2"
+        },
+        {
+          "en": "OK",
+          "zh": "好的",
+          "official": "OK",
+          "list": "level2"
+        },
+        {
+          "en": "welcome",
+          "zh": "欢迎",
+          "official": "welcome",
+          "list": "level2"
+        },
+        {
+          "en": "fine",
+          "zh": "好的",
+          "official": "fine",
+          "list": "level2"
+        },
+        {
+          "en": "dear",
+          "zh": "亲爱的",
+          "official": "dear",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "我、你、他",
+      "order": 2,
+      "list": "level2",
+      "words": [
+        {
+          "en": "I",
+          "zh": "我",
+          "official": "I",
+          "list": "level2"
+        },
+        {
+          "en": "you",
+          "zh": "你",
+          "official": "you",
+          "list": "level2"
+        },
+        {
+          "en": "he",
+          "zh": "他",
+          "official": "he",
+          "list": "level2"
+        },
+        {
+          "en": "she",
+          "zh": "她",
+          "official": "she",
+          "list": "level2"
+        },
+        {
+          "en": "we",
+          "zh": "我们",
+          "official": "we",
+          "list": "level2"
+        },
+        {
+          "en": "they",
+          "zh": "他们",
+          "official": "they",
+          "list": "level2"
+        },
+        {
+          "en": "it",
+          "zh": "它",
+          "official": "it",
+          "list": "level2"
+        },
+        {
+          "en": "my",
+          "zh": "我的",
+          "official": "my",
+          "list": "level2"
+        },
+        {
+          "en": "your",
+          "zh": "你的",
+          "official": "your",
+          "list": "level2"
+        },
+        {
+          "en": "his",
+          "zh": "他的",
+          "official": "his",
+          "list": "level2"
+        },
+        {
+          "en": "her",
+          "zh": "她的；她",
+          "official": "her",
+          "list": "level2"
+        },
+        {
+          "en": "its",
+          "zh": "它的",
+          "official": "its",
+          "list": "level2"
+        },
+        {
+          "en": "our",
+          "zh": "我们的",
+          "official": "our",
+          "list": "level2"
+        },
+        {
+          "en": "their",
+          "zh": "他们的",
+          "official": "their",
+          "list": "level2"
+        },
+        {
+          "en": "me",
+          "zh": "我（宾格）",
+          "official": "me",
+          "list": "level2"
+        },
+        {
+          "en": "him",
+          "zh": "他（宾格）",
+          "official": "him",
+          "list": "level2"
+        },
+        {
+          "en": "them",
+          "zh": "他们（宾格）",
+          "official": "them",
+          "list": "level2"
+        },
+        {
+          "en": "us",
+          "zh": "我们（宾格）",
+          "official": "us",
+          "list": "level2"
+        },
+        {
+          "en": "name",
+          "zh": "名字",
+          "official": "name",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "numbers-1-10",
+      "title": "数字 1–10",
+      "order": 3,
+      "list": "numerals",
+      "words": [
+        {
+          "en": "one",
+          "zh": "一",
+          "official": "one",
+          "list": "numerals"
+        },
+        {
+          "en": "two",
+          "zh": "二",
+          "official": "two",
+          "list": "numerals"
+        },
+        {
+          "en": "three",
+          "zh": "三",
+          "official": "three",
+          "list": "numerals"
+        },
+        {
+          "en": "four",
+          "zh": "四",
+          "official": "four",
+          "list": "numerals"
+        },
+        {
+          "en": "five",
+          "zh": "五",
+          "official": "five",
+          "list": "numerals"
+        },
+        {
+          "en": "six",
+          "zh": "六",
+          "official": "six",
+          "list": "numerals"
+        },
+        {
+          "en": "seven",
+          "zh": "七",
+          "official": "seven",
+          "list": "numerals"
+        },
+        {
+          "en": "eight",
+          "zh": "八",
+          "official": "eight",
+          "list": "numerals"
+        },
+        {
+          "en": "nine",
+          "zh": "九",
+          "official": "nine",
+          "list": "numerals"
+        },
+        {
+          "en": "ten",
+          "zh": "十",
+          "official": "ten",
+          "list": "numerals"
+        }
+      ]
+    },
+    {
+      "id": "numbers-11-20",
+      "title": "数字 11–20",
+      "order": 4,
+      "list": "numerals",
+      "words": [
+        {
+          "en": "eleven",
+          "zh": "十一",
+          "official": "eleven",
+          "list": "numerals"
+        },
+        {
+          "en": "twelve",
+          "zh": "十二",
+          "official": "twelve",
+          "list": "numerals"
+        },
+        {
+          "en": "thirteen",
+          "zh": "十三",
+          "official": "thirteen",
+          "list": "numerals"
+        },
+        {
+          "en": "fourteen",
+          "zh": "十四",
+          "official": "fourteen",
+          "list": "numerals"
+        },
+        {
+          "en": "fifteen",
+          "zh": "十五",
+          "official": "fifteen",
+          "list": "numerals"
+        },
+        {
+          "en": "sixteen",
+          "zh": "十六",
+          "official": "sixteen",
+          "list": "numerals"
+        },
+        {
+          "en": "seventeen",
+          "zh": "十七",
+          "official": "seventeen",
+          "list": "numerals"
+        },
+        {
+          "en": "eighteen",
+          "zh": "十八",
+          "official": "eighteen",
+          "list": "numerals"
+        },
+        {
+          "en": "nineteen",
+          "zh": "十九",
+          "official": "nineteen",
+          "list": "numerals"
+        },
+        {
+          "en": "twenty",
+          "zh": "二十",
+          "official": "twenty",
+          "list": "numerals"
+        }
+      ]
+    },
+    {
+      "id": "colours",
+      "title": "颜色",
+      "order": 5,
+      "list": "level2",
+      "words": [
+        {
+          "en": "red",
+          "zh": "红色的",
+          "official": "red",
+          "list": "level2"
+        },
+        {
+          "en": "yellow",
+          "zh": "黄色的",
+          "official": "yellow",
+          "list": "level2"
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色的",
+          "official": "blue",
+          "list": "level2"
+        },
+        {
+          "en": "green",
+          "zh": "绿色的",
+          "official": "green",
+          "list": "level2"
+        },
+        {
+          "en": "black",
+          "zh": "黑色的",
+          "official": "black",
+          "list": "level2"
+        },
+        {
+          "en": "white",
+          "zh": "白色的",
+          "official": "white",
+          "list": "level2"
+        },
+        {
+          "en": "brown",
+          "zh": "棕色的",
+          "official": "brown",
+          "list": "level2"
+        },
+        {
+          "en": "pink",
+          "zh": "粉色的",
+          "official": "pink",
+          "list": "level2"
+        },
+        {
+          "en": "orange",
+          "zh": "橙色的；橙子",
+          "official": "orange",
+          "list": "level2"
+        },
+        {
+          "en": "colour",
+          "zh": "颜色",
+          "official": "colour",
+          "list": "level2",
+          "note": "(AmE color)"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "家庭",
+      "order": 6,
+      "list": "level2",
+      "words": [
+        {
+          "en": "father",
+          "zh": "爸爸",
+          "official": "father",
+          "list": "level2",
+          "note": "(dad)"
+        },
+        {
+          "en": "mother",
+          "zh": "妈妈",
+          "official": "mother",
+          "list": "level2",
+          "note": "(mum AmE mom)"
+        },
+        {
+          "en": "brother",
+          "zh": "哥哥；弟弟",
+          "official": "brother",
+          "list": "level2"
+        },
+        {
+          "en": "sister",
+          "zh": "姐姐；妹妹",
+          "official": "sister",
+          "list": "level2"
+        },
+        {
+          "en": "grandfather",
+          "zh": "爷爷；外公",
+          "official": "grandfather",
+          "list": "level2",
+          "note": "(grandpa)"
+        },
+        {
+          "en": "grandmother",
+          "zh": "奶奶；外婆",
+          "official": "grandmother",
+          "list": "level2",
+          "note": "(grandma)"
+        },
+        {
+          "en": "family",
+          "zh": "家庭",
+          "official": "family",
+          "list": "level2"
+        },
+        {
+          "en": "baby",
+          "zh": "婴儿",
+          "official": "baby",
+          "list": "level2"
+        },
+        {
+          "en": "aunt",
+          "zh": "阿姨",
+          "official": "aunt",
+          "list": "level2"
+        },
+        {
+          "en": "uncle",
+          "zh": "叔叔；舅舅",
+          "official": "uncle",
+          "list": "level2"
+        },
+        {
+          "en": "cousin",
+          "zh": "表亲；堂亲",
+          "official": "cousin",
+          "list": "level2"
+        },
+        {
+          "en": "parent",
+          "zh": "家长；父母",
+          "official": "parent",
+          "list": "level2"
+        },
+        {
+          "en": "man",
+          "zh": "男人",
+          "official": "man",
+          "list": "level2",
+          "note": "(pl. men)"
+        },
+        {
+          "en": "woman",
+          "zh": "女人",
+          "official": "woman",
+          "list": "level2",
+          "note": "(pl. women)"
+        },
+        {
+          "en": "boy",
+          "zh": "男孩",
+          "official": "boy",
+          "list": "level2"
+        },
+        {
+          "en": "girl",
+          "zh": "女孩",
+          "official": "girl",
+          "list": "level2"
+        },
+        {
+          "en": "kid",
+          "zh": "小孩",
+          "official": "kid",
+          "list": "level2"
+        },
+        {
+          "en": "child",
+          "zh": "孩子",
+          "official": "child",
+          "list": "level2",
+          "note": "(pl. children)"
+        },
+        {
+          "en": "people",
+          "zh": "人们",
+          "official": "people",
+          "list": "level2"
+        },
+        {
+          "en": "friend",
+          "zh": "朋友",
+          "official": "friend",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "school-things",
+      "title": "学习用品",
+      "order": 7,
+      "list": "level2",
+      "words": [
+        {
+          "en": "book",
+          "zh": "书",
+          "official": "book",
+          "list": "level2"
+        },
+        {
+          "en": "pen",
+          "zh": "钢笔",
+          "official": "pen",
+          "list": "level2"
+        },
+        {
+          "en": "pencil",
+          "zh": "铅笔",
+          "official": "pencil",
+          "list": "level2"
+        },
+        {
+          "en": "ruler",
+          "zh": "尺子",
+          "official": "ruler",
+          "list": "level2"
+        },
+        {
+          "en": "bag",
+          "zh": "包",
+          "official": "bag",
+          "list": "level2"
+        },
+        {
+          "en": "schoolbag",
+          "zh": "书包",
+          "official": "schoolbag",
+          "list": "level2"
+        },
+        {
+          "en": "paper",
+          "zh": "纸",
+          "official": "paper",
+          "list": "level2"
+        },
+        {
+          "en": "desk",
+          "zh": "课桌",
+          "official": "desk",
+          "list": "level2"
+        },
+        {
+          "en": "chair",
+          "zh": "椅子",
+          "official": "chair",
+          "list": "level2"
+        },
+        {
+          "en": "blackboard",
+          "zh": "黑板",
+          "official": "blackboard",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "title": "动物（一）",
+      "order": 8,
+      "list": "level2",
+      "words": [
+        {
+          "en": "cat",
+          "zh": "猫",
+          "official": "cat",
+          "list": "level2"
+        },
+        {
+          "en": "dog",
+          "zh": "狗",
+          "official": "dog",
+          "list": "level2"
+        },
+        {
+          "en": "bird",
+          "zh": "鸟",
+          "official": "bird",
+          "list": "level2"
+        },
+        {
+          "en": "fish",
+          "zh": "鱼",
+          "official": "fish",
+          "list": "level2"
+        },
+        {
+          "en": "pig",
+          "zh": "猪",
+          "official": "pig",
+          "list": "level2"
+        },
+        {
+          "en": "duck",
+          "zh": "鸭子",
+          "official": "duck",
+          "list": "level2"
+        },
+        {
+          "en": "cow",
+          "zh": "奶牛",
+          "official": "cow",
+          "list": "level2"
+        },
+        {
+          "en": "horse",
+          "zh": "马",
+          "official": "horse",
+          "list": "level2"
+        },
+        {
+          "en": "sheep",
+          "zh": "绵羊",
+          "official": "sheep",
+          "list": "level2",
+          "note": "(pl. sheep)"
+        },
+        {
+          "en": "rabbit",
+          "zh": "兔子",
+          "official": "rabbit",
+          "list": "level2"
+        },
+        {
+          "en": "mouse",
+          "zh": "老鼠",
+          "official": "mouse",
+          "list": "level2",
+          "note": "(pl. mice)"
+        },
+        {
+          "en": "pet",
+          "zh": "宠物",
+          "official": "pet",
+          "list": "level2"
+        },
+        {
+          "en": "animal",
+          "zh": "动物",
+          "official": "animal",
+          "list": "level2"
+        },
+        {
+          "en": "bee",
+          "zh": "蜜蜂",
+          "official": "bee",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "animals-wild",
+      "title": "动物（二）",
+      "order": 9,
+      "list": "level2",
+      "words": [
+        {
+          "en": "monkey",
+          "zh": "猴子",
+          "official": "monkey",
+          "list": "level2"
+        },
+        {
+          "en": "panda",
+          "zh": "熊猫",
+          "official": "panda",
+          "list": "level2"
+        },
+        {
+          "en": "elephant",
+          "zh": "大象",
+          "official": "elephant",
+          "list": "level2"
+        },
+        {
+          "en": "tiger",
+          "zh": "老虎",
+          "official": "tiger",
+          "list": "level2"
+        },
+        {
+          "en": "lion",
+          "zh": "狮子",
+          "official": "lion",
+          "list": "level2"
+        },
+        {
+          "en": "bear",
+          "zh": "熊",
+          "official": "bear",
+          "list": "level2"
+        },
+        {
+          "en": "zoo",
+          "zh": "动物园",
+          "official": "zoo",
+          "list": "level2"
+        },
+        {
+          "en": "tail",
+          "zh": "尾巴",
+          "official": "tail",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "food-fruit",
+      "title": "水果和零食",
+      "order": 10,
+      "list": "level2",
+      "words": [
+        {
+          "en": "apple",
+          "zh": "苹果",
+          "official": "apple",
+          "list": "level2"
+        },
+        {
+          "en": "banana",
+          "zh": "香蕉",
+          "official": "banana",
+          "list": "level2"
+        },
+        {
+          "en": "grape",
+          "zh": "葡萄",
+          "official": "grape",
+          "list": "level2"
+        },
+        {
+          "en": "cake",
+          "zh": "蛋糕",
+          "official": "cake",
+          "list": "level2"
+        },
+        {
+          "en": "candy",
+          "zh": "糖果",
+          "official": "candy",
+          "list": "level2"
+        },
+        {
+          "en": "ice",
+          "zh": "冰",
+          "official": "ice",
+          "list": "level2"
+        },
+        {
+          "en": "ice cream",
+          "zh": "冰淇淋",
+          "official": "ice cream",
+          "list": "level2"
+        },
+        {
+          "en": "fruit",
+          "zh": "水果",
+          "official": "fruit",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "food-meals",
+      "title": "食物和餐食",
+      "order": 11,
+      "list": "level2",
+      "words": [
+        {
+          "en": "egg",
+          "zh": "鸡蛋",
+          "official": "egg",
+          "list": "level2"
+        },
+        {
+          "en": "milk",
+          "zh": "牛奶",
+          "official": "milk",
+          "list": "level2"
+        },
+        {
+          "en": "bread",
+          "zh": "面包",
+          "official": "bread",
+          "list": "level2"
+        },
+        {
+          "en": "rice",
+          "zh": "米饭",
+          "official": "rice",
+          "list": "level2"
+        },
+        {
+          "en": "noodle",
+          "zh": "面条",
+          "official": "noodle",
+          "list": "level2"
+        },
+        {
+          "en": "water",
+          "zh": "水",
+          "official": "water",
+          "list": "level2"
+        },
+        {
+          "en": "juice",
+          "zh": "果汁",
+          "official": "juice",
+          "list": "level2"
+        },
+        {
+          "en": "tea",
+          "zh": "茶",
+          "official": "tea",
+          "list": "level2"
+        },
+        {
+          "en": "chicken",
+          "zh": "鸡；鸡肉",
+          "official": "chicken",
+          "list": "level2"
+        },
+        {
+          "en": "meat",
+          "zh": "肉",
+          "official": "meat",
+          "list": "level2"
+        },
+        {
+          "en": "soup",
+          "zh": "汤",
+          "official": "soup",
+          "list": "level2"
+        },
+        {
+          "en": "tomato",
+          "zh": "西红柿",
+          "official": "tomato",
+          "list": "level2"
+        },
+        {
+          "en": "potato",
+          "zh": "土豆",
+          "official": "potato",
+          "list": "level2"
+        },
+        {
+          "en": "vegetable",
+          "zh": "蔬菜",
+          "official": "vegetable",
+          "list": "level2"
+        },
+        {
+          "en": "food",
+          "zh": "食物",
+          "official": "food",
+          "list": "level2"
+        },
+        {
+          "en": "breakfast",
+          "zh": "早餐",
+          "official": "breakfast",
+          "list": "level2"
+        },
+        {
+          "en": "lunch",
+          "zh": "午餐",
+          "official": "lunch",
+          "list": "level2"
+        },
+        {
+          "en": "dinner",
+          "zh": "晚餐",
+          "official": "dinner",
+          "list": "level2"
+        },
+        {
+          "en": "hungry",
+          "zh": "饿的",
+          "official": "hungry",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "身体",
+      "order": 12,
+      "list": "level2",
+      "words": [
+        {
+          "en": "head",
+          "zh": "头",
+          "official": "head",
+          "list": "level2"
+        },
+        {
+          "en": "face",
+          "zh": "脸",
+          "official": "face",
+          "list": "level2"
+        },
+        {
+          "en": "eye",
+          "zh": "眼睛",
+          "official": "eye",
+          "list": "level2"
+        },
+        {
+          "en": "ear",
+          "zh": "耳朵",
+          "official": "ear",
+          "list": "level2"
+        },
+        {
+          "en": "nose",
+          "zh": "鼻子",
+          "official": "nose",
+          "list": "level2"
+        },
+        {
+          "en": "mouth",
+          "zh": "嘴巴",
+          "official": "mouth",
+          "list": "level2"
+        },
+        {
+          "en": "hand",
+          "zh": "手",
+          "official": "hand",
+          "list": "level2"
+        },
+        {
+          "en": "arm",
+          "zh": "手臂",
+          "official": "arm",
+          "list": "level2"
+        },
+        {
+          "en": "leg",
+          "zh": "腿",
+          "official": "leg",
+          "list": "level2"
+        },
+        {
+          "en": "foot",
+          "zh": "脚",
+          "official": "foot",
+          "list": "level2",
+          "note": "(pl. feet)"
+        },
+        {
+          "en": "hair",
+          "zh": "头发",
+          "official": "hair",
+          "list": "level2"
+        },
+        {
+          "en": "body",
+          "zh": "身体",
+          "official": "body",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "title": "衣服",
+      "order": 13,
+      "list": "level2",
+      "words": [
+        {
+          "en": "shirt",
+          "zh": "衬衫",
+          "official": "shirt",
+          "list": "level2"
+        },
+        {
+          "en": "skirt",
+          "zh": "裙子",
+          "official": "skirt",
+          "list": "level2"
+        },
+        {
+          "en": "dress",
+          "zh": "连衣裙",
+          "official": "dress",
+          "list": "level2"
+        },
+        {
+          "en": "shorts",
+          "zh": "短裤",
+          "official": "shorts",
+          "list": "level2"
+        },
+        {
+          "en": "shoe",
+          "zh": "鞋子",
+          "official": "shoe",
+          "list": "level2"
+        },
+        {
+          "en": "sock",
+          "zh": "袜子",
+          "official": "sock",
+          "list": "level2"
+        },
+        {
+          "en": "coat",
+          "zh": "外套",
+          "official": "coat",
+          "list": "level2"
+        },
+        {
+          "en": "cap",
+          "zh": "帽子",
+          "official": "cap",
+          "list": "level2"
+        },
+        {
+          "en": "sweater",
+          "zh": "毛衣",
+          "official": "sweater",
+          "list": "level2"
+        },
+        {
+          "en": "clothes",
+          "zh": "衣服",
+          "official": "clothes",
+          "list": "level2"
+        },
+        {
+          "en": "trousers",
+          "zh": "裤子",
+          "official": "trousers",
+          "list": "level2"
+        },
+        {
+          "en": "wear",
+          "zh": "穿",
+          "official": "wear",
+          "list": "level2"
+        },
+        {
+          "en": "pair",
+          "zh": "一双；一对",
+          "official": "pair",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "家和房间",
+      "order": 14,
+      "list": "level2",
+      "words": [
+        {
+          "en": "home",
+          "zh": "家",
+          "official": "home",
+          "list": "level2"
+        },
+        {
+          "en": "house",
+          "zh": "房子",
+          "official": "house",
+          "list": "level2"
+        },
+        {
+          "en": "room",
+          "zh": "房间",
+          "official": "room",
+          "list": "level2"
+        },
+        {
+          "en": "door",
+          "zh": "门",
+          "official": "door",
+          "list": "level2"
+        },
+        {
+          "en": "window",
+          "zh": "窗户",
+          "official": "window",
+          "list": "level2"
+        },
+        {
+          "en": "bed",
+          "zh": "床",
+          "official": "bed",
+          "list": "level2"
+        },
+        {
+          "en": "table",
+          "zh": "桌子",
+          "official": "table",
+          "list": "level2"
+        },
+        {
+          "en": "wall",
+          "zh": "墙",
+          "official": "wall",
+          "list": "level2"
+        },
+        {
+          "en": "floor",
+          "zh": "地板",
+          "official": "floor",
+          "list": "level2"
+        },
+        {
+          "en": "kitchen",
+          "zh": "厨房",
+          "official": "kitchen",
+          "list": "level2"
+        },
+        {
+          "en": "toilet",
+          "zh": "厕所",
+          "official": "toilet",
+          "list": "level2"
+        },
+        {
+          "en": "garden",
+          "zh": "花园",
+          "official": "garden",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "weekdays",
+      "title": "星期",
+      "order": 15,
+      "list": "weekdays",
+      "words": [
+        {
+          "en": "Monday",
+          "zh": "星期一",
+          "official": "Monday",
+          "list": "weekdays"
+        },
+        {
+          "en": "Tuesday",
+          "zh": "星期二",
+          "official": "Tuesday",
+          "list": "weekdays"
+        },
+        {
+          "en": "Wednesday",
+          "zh": "星期三",
+          "official": "Wednesday",
+          "list": "weekdays"
+        },
+        {
+          "en": "Thursday",
+          "zh": "星期四",
+          "official": "Thursday",
+          "list": "weekdays"
+        },
+        {
+          "en": "Friday",
+          "zh": "星期五",
+          "official": "Friday",
+          "list": "weekdays"
+        },
+        {
+          "en": "Saturday",
+          "zh": "星期六",
+          "official": "Saturday",
+          "list": "weekdays"
+        },
+        {
+          "en": "Sunday",
+          "zh": "星期日",
+          "official": "Sunday",
+          "list": "weekdays"
+        }
+      ]
+    },
+    {
+      "id": "months",
+      "title": "月份",
+      "order": 16,
+      "list": "months",
+      "words": [
+        {
+          "en": "January",
+          "zh": "一月",
+          "official": "January",
+          "list": "months"
+        },
+        {
+          "en": "February",
+          "zh": "二月",
+          "official": "February",
+          "list": "months"
+        },
+        {
+          "en": "March",
+          "zh": "三月",
+          "official": "March",
+          "list": "months"
+        },
+        {
+          "en": "April",
+          "zh": "四月",
+          "official": "April",
+          "list": "months"
+        },
+        {
+          "en": "May",
+          "zh": "五月",
+          "official": "May",
+          "list": "months"
+        },
+        {
+          "en": "June",
+          "zh": "六月",
+          "official": "June",
+          "list": "months"
+        },
+        {
+          "en": "July",
+          "zh": "七月",
+          "official": "July",
+          "list": "months"
+        },
+        {
+          "en": "August",
+          "zh": "八月",
+          "official": "August",
+          "list": "months"
+        },
+        {
+          "en": "September",
+          "zh": "九月",
+          "official": "September",
+          "list": "months"
+        },
+        {
+          "en": "October",
+          "zh": "十月",
+          "official": "October",
+          "list": "months"
+        },
+        {
+          "en": "November",
+          "zh": "十一月",
+          "official": "November",
+          "list": "months"
+        },
+        {
+          "en": "December",
+          "zh": "十二月",
+          "official": "December",
+          "list": "months"
+        }
+      ]
+    },
+    {
+      "id": "numbers-tens",
+      "title": "几十、百、千和百万",
+      "order": 17,
+      "list": "numerals",
+      "words": [
+        {
+          "en": "thirty",
+          "zh": "三十",
+          "official": "thirty",
+          "list": "numerals"
+        },
+        {
+          "en": "forty",
+          "zh": "四十",
+          "official": "forty",
+          "list": "numerals"
+        },
+        {
+          "en": "fifty",
+          "zh": "五十",
+          "official": "fifty",
+          "list": "numerals"
+        },
+        {
+          "en": "sixty",
+          "zh": "六十",
+          "official": "sixty",
+          "list": "numerals"
+        },
+        {
+          "en": "seventy",
+          "zh": "七十",
+          "official": "seventy",
+          "list": "numerals"
+        },
+        {
+          "en": "eighty",
+          "zh": "八十",
+          "official": "eighty",
+          "list": "numerals"
+        },
+        {
+          "en": "ninety",
+          "zh": "九十",
+          "official": "ninety",
+          "list": "numerals"
+        },
+        {
+          "en": "hundred",
+          "zh": "百",
+          "official": "hundred",
+          "list": "numerals"
+        },
+        {
+          "en": "thousand",
+          "zh": "千",
+          "official": "thousand",
+          "list": "numerals"
+        },
+        {
+          "en": "million",
+          "zh": "百万",
+          "official": "million",
+          "list": "numerals"
+        }
+      ]
+    },
+    {
+      "id": "ordinals-1-10",
+      "title": "序数词 1–10",
+      "order": 18,
+      "list": "numerals",
+      "words": [
+        {
+          "en": "first",
+          "zh": "第一",
+          "official": "first",
+          "list": "numerals"
+        },
+        {
+          "en": "second",
+          "zh": "第二",
+          "official": "second",
+          "list": "numerals"
+        },
+        {
+          "en": "third",
+          "zh": "第三",
+          "official": "third",
+          "list": "numerals"
+        },
+        {
+          "en": "fourth",
+          "zh": "第四",
+          "official": "fourth",
+          "list": "numerals"
+        },
+        {
+          "en": "fifth",
+          "zh": "第五",
+          "official": "fifth",
+          "list": "numerals"
+        },
+        {
+          "en": "sixth",
+          "zh": "第六",
+          "official": "sixth",
+          "list": "numerals"
+        },
+        {
+          "en": "seventh",
+          "zh": "第七",
+          "official": "seventh",
+          "list": "numerals"
+        },
+        {
+          "en": "eighth",
+          "zh": "第八",
+          "official": "eighth",
+          "list": "numerals"
+        },
+        {
+          "en": "ninth",
+          "zh": "第九",
+          "official": "ninth",
+          "list": "numerals"
+        },
+        {
+          "en": "tenth",
+          "zh": "第十",
+          "official": "tenth",
+          "list": "numerals"
+        }
+      ]
+    },
+    {
+      "id": "ordinals-11-20",
+      "title": "序数词 11–20",
+      "order": 19,
+      "list": "numerals",
+      "words": [
+        {
+          "en": "eleventh",
+          "zh": "第十一",
+          "official": "eleventh",
+          "list": "numerals"
+        },
+        {
+          "en": "twelfth",
+          "zh": "第十二",
+          "official": "twelfth",
+          "list": "numerals"
+        },
+        {
+          "en": "thirteenth",
+          "zh": "第十三",
+          "official": "thirteenth",
+          "list": "numerals"
+        },
+        {
+          "en": "fourteenth",
+          "zh": "第十四",
+          "official": "fourteenth",
+          "list": "numerals"
+        },
+        {
+          "en": "fifteenth",
+          "zh": "第十五",
+          "official": "fifteenth",
+          "list": "numerals"
+        },
+        {
+          "en": "sixteenth",
+          "zh": "第十六",
+          "official": "sixteenth",
+          "list": "numerals"
+        },
+        {
+          "en": "seventeenth",
+          "zh": "第十七",
+          "official": "seventeenth",
+          "list": "numerals"
+        },
+        {
+          "en": "eighteenth",
+          "zh": "第十八",
+          "official": "eighteenth",
+          "list": "numerals"
+        },
+        {
+          "en": "nineteenth",
+          "zh": "第十九",
+          "official": "nineteenth",
+          "list": "numerals"
+        },
+        {
+          "en": "twentieth",
+          "zh": "第二十",
+          "official": "twentieth",
+          "list": "numerals"
+        }
+      ]
+    },
+    {
+      "id": "ordinals-tens",
+      "title": "整十和第一百",
+      "order": 20,
+      "list": "numerals",
+      "words": [
+        {
+          "en": "thirtieth",
+          "zh": "第三十",
+          "official": "thirtieth",
+          "list": "numerals"
+        },
+        {
+          "en": "fortieth",
+          "zh": "第四十",
+          "official": "fortieth",
+          "list": "numerals"
+        },
+        {
+          "en": "fiftieth",
+          "zh": "第五十",
+          "official": "fiftieth",
+          "list": "numerals"
+        },
+        {
+          "en": "sixtieth",
+          "zh": "第六十",
+          "official": "sixtieth",
+          "list": "numerals"
+        },
+        {
+          "en": "seventieth",
+          "zh": "第七十",
+          "official": "seventieth",
+          "list": "numerals"
+        },
+        {
+          "en": "eightieth",
+          "zh": "第八十",
+          "official": "eightieth",
+          "list": "numerals"
+        },
+        {
+          "en": "ninetieth",
+          "zh": "第九十",
+          "official": "ninetieth",
+          "list": "numerals"
+        },
+        {
+          "en": "hundredth",
+          "zh": "第一百",
+          "official": "hundredth",
+          "list": "numerals"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "时间",
+      "order": 21,
+      "list": "level2",
+      "words": [
+        {
+          "en": "morning",
+          "zh": "早上",
+          "official": "morning",
+          "list": "level2"
+        },
+        {
+          "en": "afternoon",
+          "zh": "下午",
+          "official": "afternoon",
+          "list": "level2"
+        },
+        {
+          "en": "evening",
+          "zh": "晚上",
+          "official": "evening",
+          "list": "level2"
+        },
+        {
+          "en": "night",
+          "zh": "夜晚",
+          "official": "night",
+          "list": "level2"
+        },
+        {
+          "en": "today",
+          "zh": "今天",
+          "official": "today",
+          "list": "level2"
+        },
+        {
+          "en": "tomorrow",
+          "zh": "明天",
+          "official": "tomorrow",
+          "list": "level2"
+        },
+        {
+          "en": "yesterday",
+          "zh": "昨天",
+          "official": "yesterday",
+          "list": "level2"
+        },
+        {
+          "en": "day",
+          "zh": "一天；白天",
+          "official": "day",
+          "list": "level2"
+        },
+        {
+          "en": "week",
+          "zh": "星期",
+          "official": "week",
+          "list": "level2"
+        },
+        {
+          "en": "month",
+          "zh": "月份",
+          "official": "month",
+          "list": "level2"
+        },
+        {
+          "en": "year",
+          "zh": "年",
+          "official": "year",
+          "list": "level2"
+        },
+        {
+          "en": "age",
+          "zh": "年龄",
+          "official": "age",
+          "list": "level2"
+        },
+        {
+          "en": "time",
+          "zh": "时间",
+          "official": "time",
+          "list": "level2"
+        },
+        {
+          "en": "o'clock",
+          "zh": "点钟",
+          "official": "o'clock",
+          "list": "level2"
+        },
+        {
+          "en": "hour",
+          "zh": "小时",
+          "official": "hour",
+          "list": "level2"
+        },
+        {
+          "en": "minute",
+          "zh": "分钟",
+          "official": "minute",
+          "list": "level2"
+        },
+        {
+          "en": "clock",
+          "zh": "时钟",
+          "official": "clock",
+          "list": "level2"
+        },
+        {
+          "en": "holiday",
+          "zh": "假日",
+          "official": "holiday",
+          "list": "level2"
+        },
+        {
+          "en": "birthday",
+          "zh": "生日",
+          "official": "birthday",
+          "list": "level2"
+        },
+        {
+          "en": "party",
+          "zh": "聚会",
+          "official": "party",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "天气和季节",
+      "order": 22,
+      "list": "level2",
+      "words": [
+        {
+          "en": "sun",
+          "zh": "太阳",
+          "official": "sun",
+          "list": "level2"
+        },
+        {
+          "en": "sunny",
+          "zh": "晴朗的",
+          "official": "sunny",
+          "list": "level2"
+        },
+        {
+          "en": "rain",
+          "zh": "下雨；雨",
+          "official": "rain",
+          "list": "level2"
+        },
+        {
+          "en": "snow",
+          "zh": "雪；下雪",
+          "official": "snow",
+          "list": "level2"
+        },
+        {
+          "en": "windy",
+          "zh": "有风的",
+          "official": "windy",
+          "list": "level2"
+        },
+        {
+          "en": "cloudy",
+          "zh": "多云的",
+          "official": "cloudy",
+          "list": "level2"
+        },
+        {
+          "en": "hot",
+          "zh": "热的",
+          "official": "hot",
+          "list": "level2"
+        },
+        {
+          "en": "cold",
+          "zh": "冷的",
+          "official": "cold",
+          "list": "level2"
+        },
+        {
+          "en": "warm",
+          "zh": "温暖的",
+          "official": "warm",
+          "list": "level2"
+        },
+        {
+          "en": "cool",
+          "zh": "凉爽的；酷",
+          "official": "cool",
+          "list": "level2"
+        },
+        {
+          "en": "weather",
+          "zh": "天气",
+          "official": "weather",
+          "list": "level2"
+        },
+        {
+          "en": "spring",
+          "zh": "春天",
+          "official": "spring",
+          "list": "level2"
+        },
+        {
+          "en": "summer",
+          "zh": "夏天",
+          "official": "summer",
+          "list": "level2"
+        },
+        {
+          "en": "autumn",
+          "zh": "秋天",
+          "official": "autumn",
+          "list": "level2"
+        },
+        {
+          "en": "winter",
+          "zh": "冬天",
+          "official": "winter",
+          "list": "level2"
+        },
+        {
+          "en": "season",
+          "zh": "季节",
+          "official": "season",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "school-life",
+      "title": "学校生活",
+      "order": 23,
+      "list": "level2",
+      "words": [
+        {
+          "en": "school",
+          "zh": "学校",
+          "official": "school",
+          "list": "level2"
+        },
+        {
+          "en": "classroom",
+          "zh": "教室",
+          "official": "classroom",
+          "list": "level2"
+        },
+        {
+          "en": "class",
+          "zh": "课；班级",
+          "official": "class",
+          "list": "level2"
+        },
+        {
+          "en": "teacher",
+          "zh": "老师",
+          "official": "teacher",
+          "list": "level2"
+        },
+        {
+          "en": "student",
+          "zh": "学生",
+          "official": "student",
+          "list": "level2"
+        },
+        {
+          "en": "lesson",
+          "zh": "课",
+          "official": "lesson",
+          "list": "level2"
+        },
+        {
+          "en": "subject",
+          "zh": "科目",
+          "official": "subject",
+          "list": "level2"
+        },
+        {
+          "en": "maths",
+          "zh": "数学",
+          "official": "maths",
+          "list": "level2",
+          "note": "(=mathematics, AmE math)"
+        },
+        {
+          "en": "English",
+          "zh": "英语",
+          "official": "English",
+          "list": "level2"
+        },
+        {
+          "en": "Chinese",
+          "zh": "中文；中国的",
+          "official": "Chinese",
+          "list": "level2"
+        },
+        {
+          "en": "art",
+          "zh": "美术",
+          "official": "art",
+          "list": "level2"
+        },
+        {
+          "en": "PE",
+          "zh": "体育",
+          "official": "PE",
+          "list": "level2",
+          "note": "(=physical education)"
+        },
+        {
+          "en": "music",
+          "zh": "音乐",
+          "official": "music",
+          "list": "level2"
+        },
+        {
+          "en": "science",
+          "zh": "科学",
+          "official": "science",
+          "list": "level2"
+        },
+        {
+          "en": "computer",
+          "zh": "电脑",
+          "official": "computer",
+          "list": "level2"
+        },
+        {
+          "en": "library",
+          "zh": "图书馆",
+          "official": "library",
+          "list": "level2"
+        },
+        {
+          "en": "playground",
+          "zh": "操场",
+          "official": "playground",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "sports-arts",
+      "title": "运动、艺术和学习",
+      "order": 24,
+      "list": "level2",
+      "words": [
+        {
+          "en": "sport",
+          "zh": "运动",
+          "official": "sport",
+          "list": "level2"
+        },
+        {
+          "en": "game",
+          "zh": "游戏",
+          "official": "game",
+          "list": "level2"
+        },
+        {
+          "en": "basketball",
+          "zh": "篮球",
+          "official": "basketball",
+          "list": "level2"
+        },
+        {
+          "en": "football",
+          "zh": "足球",
+          "official": "football",
+          "list": "level2"
+        },
+        {
+          "en": "ping-pong",
+          "zh": "乒乓球",
+          "official": "ping-pong",
+          "list": "level2"
+        },
+        {
+          "en": "swim",
+          "zh": "游泳",
+          "official": "swim",
+          "list": "level2"
+        },
+        {
+          "en": "sing",
+          "zh": "唱",
+          "official": "sing",
+          "list": "level2"
+        },
+        {
+          "en": "dance",
+          "zh": "跳舞",
+          "official": "dance",
+          "list": "level2"
+        },
+        {
+          "en": "draw",
+          "zh": "画画",
+          "official": "draw",
+          "list": "level2"
+        },
+        {
+          "en": "piano",
+          "zh": "钢琴",
+          "official": "piano",
+          "list": "level2"
+        },
+        {
+          "en": "read",
+          "zh": "读",
+          "official": "read",
+          "list": "level2"
+        },
+        {
+          "en": "write",
+          "zh": "写",
+          "official": "write",
+          "list": "level2"
+        },
+        {
+          "en": "study",
+          "zh": "学习",
+          "official": "study",
+          "list": "level2"
+        },
+        {
+          "en": "learn",
+          "zh": "学习",
+          "official": "learn",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "地方",
+      "order": 25,
+      "list": "level2",
+      "words": [
+        {
+          "en": "park",
+          "zh": "公园",
+          "official": "park",
+          "list": "level2"
+        },
+        {
+          "en": "shop",
+          "zh": "商店",
+          "official": "shop",
+          "list": "level2"
+        },
+        {
+          "en": "supermarket",
+          "zh": "超市",
+          "official": "supermarket",
+          "list": "level2"
+        },
+        {
+          "en": "hospital",
+          "zh": "医院",
+          "official": "hospital",
+          "list": "level2"
+        },
+        {
+          "en": "cinema",
+          "zh": "电影院",
+          "official": "cinema",
+          "list": "level2"
+        },
+        {
+          "en": "film",
+          "zh": "电影",
+          "official": "film",
+          "list": "level2"
+        },
+        {
+          "en": "farm",
+          "zh": "农场",
+          "official": "farm",
+          "list": "level2"
+        },
+        {
+          "en": "city",
+          "zh": "城市",
+          "official": "city",
+          "list": "level2"
+        },
+        {
+          "en": "street",
+          "zh": "街道",
+          "official": "street",
+          "list": "level2"
+        },
+        {
+          "en": "river",
+          "zh": "河",
+          "official": "river",
+          "list": "level2"
+        },
+        {
+          "en": "lake",
+          "zh": "湖",
+          "official": "lake",
+          "list": "level2"
+        },
+        {
+          "en": "sea",
+          "zh": "海",
+          "official": "sea",
+          "list": "level2"
+        },
+        {
+          "en": "beach",
+          "zh": "海滩",
+          "official": "beach",
+          "list": "level2"
+        },
+        {
+          "en": "hill",
+          "zh": "小山",
+          "official": "hill",
+          "list": "level2"
+        },
+        {
+          "en": "world",
+          "zh": "世界",
+          "official": "world",
+          "list": "level2"
+        },
+        {
+          "en": "hometown",
+          "zh": "家乡",
+          "official": "hometown",
+          "list": "level2"
+        },
+        {
+          "en": "place",
+          "zh": "地方",
+          "official": "place",
+          "list": "level2"
+        },
+        {
+          "en": "China",
+          "zh": "中国",
+          "official": "China",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "出行",
+      "order": 26,
+      "list": "level2",
+      "words": [
+        {
+          "en": "bus",
+          "zh": "公交车",
+          "official": "bus",
+          "list": "level2"
+        },
+        {
+          "en": "car",
+          "zh": "小汽车",
+          "official": "car",
+          "list": "level2"
+        },
+        {
+          "en": "bike",
+          "zh": "自行车",
+          "official": "bike",
+          "list": "level2",
+          "note": "(=bicycle)"
+        },
+        {
+          "en": "plane",
+          "zh": "飞机",
+          "official": "plane",
+          "list": "level2"
+        },
+        {
+          "en": "train",
+          "zh": "火车",
+          "official": "train",
+          "list": "level2"
+        },
+        {
+          "en": "boat",
+          "zh": "小船",
+          "official": "boat",
+          "list": "level2"
+        },
+        {
+          "en": "ship",
+          "zh": "轮船",
+          "official": "ship",
+          "list": "level2"
+        },
+        {
+          "en": "taxi",
+          "zh": "出租车",
+          "official": "taxi",
+          "list": "level2"
+        },
+        {
+          "en": "walk",
+          "zh": "走路",
+          "official": "walk",
+          "list": "level2"
+        },
+        {
+          "en": "go",
+          "zh": "去",
+          "official": "go",
+          "list": "level2"
+        },
+        {
+          "en": "come",
+          "zh": "来",
+          "official": "come",
+          "list": "level2"
+        },
+        {
+          "en": "way",
+          "zh": "路；方法",
+          "official": "way",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "actions-1",
+      "title": "常用动作（一）",
+      "order": 27,
+      "list": "level2",
+      "words": [
+        {
+          "en": "eat",
+          "zh": "吃",
+          "official": "eat",
+          "list": "level2"
+        },
+        {
+          "en": "drink",
+          "zh": "喝",
+          "official": "drink",
+          "list": "level2"
+        },
+        {
+          "en": "sleep",
+          "zh": "睡觉",
+          "official": "sleep",
+          "list": "level2"
+        },
+        {
+          "en": "sit",
+          "zh": "坐",
+          "official": "sit",
+          "list": "level2"
+        },
+        {
+          "en": "stand",
+          "zh": "站",
+          "official": "stand",
+          "list": "level2"
+        },
+        {
+          "en": "run",
+          "zh": "跑",
+          "official": "run",
+          "list": "level2"
+        },
+        {
+          "en": "jump",
+          "zh": "跳",
+          "official": "jump",
+          "list": "level2"
+        },
+        {
+          "en": "play",
+          "zh": "玩；打（球）",
+          "official": "play",
+          "list": "level2"
+        },
+        {
+          "en": "look",
+          "zh": "看",
+          "official": "look",
+          "list": "level2"
+        },
+        {
+          "en": "listen",
+          "zh": "听",
+          "official": "listen",
+          "list": "level2"
+        },
+        {
+          "en": "see",
+          "zh": "看见",
+          "official": "see",
+          "list": "level2"
+        },
+        {
+          "en": "hear",
+          "zh": "听见",
+          "official": "hear",
+          "list": "level2"
+        },
+        {
+          "en": "watch",
+          "zh": "看；手表",
+          "official": "watch",
+          "list": "level2"
+        },
+        {
+          "en": "speak",
+          "zh": "说",
+          "official": "speak",
+          "list": "level2"
+        },
+        {
+          "en": "say",
+          "zh": "说",
+          "official": "say",
+          "list": "level2"
+        },
+        {
+          "en": "talk",
+          "zh": "谈话",
+          "official": "talk",
+          "list": "level2"
+        },
+        {
+          "en": "tell",
+          "zh": "告诉",
+          "official": "tell",
+          "list": "level2"
+        },
+        {
+          "en": "ask",
+          "zh": "问",
+          "official": "ask",
+          "list": "level2"
+        },
+        {
+          "en": "answer",
+          "zh": "回答",
+          "official": "answer",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "actions-2",
+      "title": "常用动作（二）",
+      "order": 28,
+      "list": "level2",
+      "words": [
+        {
+          "en": "make",
+          "zh": "制作",
+          "official": "make",
+          "list": "level2"
+        },
+        {
+          "en": "take",
+          "zh": "拿；带",
+          "official": "take",
+          "list": "level2"
+        },
+        {
+          "en": "put",
+          "zh": "放",
+          "official": "put",
+          "list": "level2"
+        },
+        {
+          "en": "get",
+          "zh": "得到；到达",
+          "official": "get",
+          "list": "level2"
+        },
+        {
+          "en": "give",
+          "zh": "给",
+          "official": "give",
+          "list": "level2"
+        },
+        {
+          "en": "buy",
+          "zh": "买",
+          "official": "buy",
+          "list": "level2"
+        },
+        {
+          "en": "open",
+          "zh": "打开",
+          "official": "open",
+          "list": "level2"
+        },
+        {
+          "en": "close",
+          "zh": "关闭",
+          "official": "close",
+          "list": "level2"
+        },
+        {
+          "en": "wash",
+          "zh": "洗",
+          "official": "wash",
+          "list": "level2"
+        },
+        {
+          "en": "clean",
+          "zh": "干净的；打扫",
+          "official": "clean",
+          "list": "level2"
+        },
+        {
+          "en": "cook",
+          "zh": "做饭",
+          "official": "cook",
+          "list": "level2"
+        },
+        {
+          "en": "help",
+          "zh": "帮助",
+          "official": "help",
+          "list": "level2"
+        },
+        {
+          "en": "find",
+          "zh": "找到",
+          "official": "find",
+          "list": "level2"
+        },
+        {
+          "en": "want",
+          "zh": "想要",
+          "official": "want",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "actions-3",
+      "title": "常用动作（三）",
+      "order": 29,
+      "list": "level2",
+      "words": [
+        {
+          "en": "like",
+          "zh": "喜欢",
+          "official": "like",
+          "list": "level2"
+        },
+        {
+          "en": "love",
+          "zh": "爱",
+          "official": "love",
+          "list": "level2"
+        },
+        {
+          "en": "know",
+          "zh": "知道",
+          "official": "know",
+          "list": "level2"
+        },
+        {
+          "en": "think",
+          "zh": "想",
+          "official": "think",
+          "list": "level2"
+        },
+        {
+          "en": "try",
+          "zh": "尝试",
+          "official": "try",
+          "list": "level2"
+        },
+        {
+          "en": "stop",
+          "zh": "停止",
+          "official": "stop",
+          "list": "level2"
+        },
+        {
+          "en": "wait",
+          "zh": "等待",
+          "official": "wait",
+          "list": "level2"
+        },
+        {
+          "en": "wake",
+          "zh": "醒来",
+          "official": "wake",
+          "list": "level2"
+        },
+        {
+          "en": "catch",
+          "zh": "抓住",
+          "official": "catch",
+          "list": "level2"
+        },
+        {
+          "en": "cut",
+          "zh": "切",
+          "official": "cut",
+          "list": "level2"
+        },
+        {
+          "en": "sweep",
+          "zh": "扫地",
+          "official": "sweep",
+          "list": "level2"
+        },
+        {
+          "en": "fly",
+          "zh": "飞",
+          "official": "fly",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": "样子",
+      "order": 30,
+      "list": "level2",
+      "words": [
+        {
+          "en": "big",
+          "zh": "大的",
+          "official": "big",
+          "list": "level2"
+        },
+        {
+          "en": "small",
+          "zh": "小的",
+          "official": "small",
+          "list": "level2"
+        },
+        {
+          "en": "long",
+          "zh": "长的",
+          "official": "long",
+          "list": "level2"
+        },
+        {
+          "en": "short",
+          "zh": "短的",
+          "official": "short",
+          "list": "level2"
+        },
+        {
+          "en": "tall",
+          "zh": "高的",
+          "official": "tall",
+          "list": "level2"
+        },
+        {
+          "en": "little",
+          "zh": "小的",
+          "official": "little",
+          "list": "level2"
+        },
+        {
+          "en": "old",
+          "zh": "老的；旧的",
+          "official": "old",
+          "list": "level2"
+        },
+        {
+          "en": "new",
+          "zh": "新的",
+          "official": "new",
+          "list": "level2"
+        },
+        {
+          "en": "young",
+          "zh": "年轻的",
+          "official": "young",
+          "list": "level2"
+        },
+        {
+          "en": "thin",
+          "zh": "瘦的",
+          "official": "thin",
+          "list": "level2"
+        },
+        {
+          "en": "heavy",
+          "zh": "重的",
+          "official": "heavy",
+          "list": "level2"
+        },
+        {
+          "en": "light",
+          "zh": "灯；轻的",
+          "official": "light",
+          "list": "level2"
+        },
+        {
+          "en": "strong",
+          "zh": "强壮的",
+          "official": "strong",
+          "list": "level2"
+        },
+        {
+          "en": "beautiful",
+          "zh": "美丽的",
+          "official": "beautiful",
+          "list": "level2"
+        },
+        {
+          "en": "cute",
+          "zh": "可爱的",
+          "official": "cute",
+          "list": "level2"
+        },
+        {
+          "en": "lovely",
+          "zh": "可爱的",
+          "official": "lovely",
+          "list": "level2"
+        },
+        {
+          "en": "dirty",
+          "zh": "脏的",
+          "official": "dirty",
+          "list": "level2"
+        },
+        {
+          "en": "tidy",
+          "zh": "整洁的",
+          "official": "tidy",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "感觉和品质",
+      "order": 31,
+      "list": "level2",
+      "words": [
+        {
+          "en": "good",
+          "zh": "好的",
+          "official": "good",
+          "list": "level2"
+        },
+        {
+          "en": "bad",
+          "zh": "坏的",
+          "official": "bad",
+          "list": "level2"
+        },
+        {
+          "en": "nice",
+          "zh": "好的；友好的",
+          "official": "nice",
+          "list": "level2"
+        },
+        {
+          "en": "happy",
+          "zh": "开心的",
+          "official": "happy",
+          "list": "level2"
+        },
+        {
+          "en": "sad",
+          "zh": "伤心的",
+          "official": "sad",
+          "list": "level2"
+        },
+        {
+          "en": "angry",
+          "zh": "生气的",
+          "official": "angry",
+          "list": "level2"
+        },
+        {
+          "en": "tired",
+          "zh": "累的",
+          "official": "tired",
+          "list": "level2"
+        },
+        {
+          "en": "ill",
+          "zh": "生病的",
+          "official": "ill",
+          "list": "level2"
+        },
+        {
+          "en": "healthy",
+          "zh": "健康的",
+          "official": "healthy",
+          "list": "level2"
+        },
+        {
+          "en": "excited",
+          "zh": "兴奋的",
+          "official": "excited",
+          "list": "level2"
+        },
+        {
+          "en": "kind",
+          "zh": "友善的",
+          "official": "kind",
+          "list": "level2"
+        },
+        {
+          "en": "careful",
+          "zh": "小心的",
+          "official": "careful",
+          "list": "level2"
+        },
+        {
+          "en": "quiet",
+          "zh": "安静的",
+          "official": "quiet",
+          "list": "level2"
+        },
+        {
+          "en": "busy",
+          "zh": "忙碌的",
+          "official": "busy",
+          "list": "level2"
+        },
+        {
+          "en": "clever",
+          "zh": "聪明的",
+          "official": "clever",
+          "list": "level2"
+        },
+        {
+          "en": "famous",
+          "zh": "著名的",
+          "official": "famous",
+          "list": "level2"
+        },
+        {
+          "en": "helpful",
+          "zh": "有帮助的",
+          "official": "helpful",
+          "list": "level2"
+        },
+        {
+          "en": "great",
+          "zh": "很棒的",
+          "official": "great",
+          "list": "level2"
+        },
+        {
+          "en": "best",
+          "zh": "最好的",
+          "official": "best",
+          "list": "level2"
+        },
+        {
+          "en": "favourite",
+          "zh": "最喜欢的",
+          "official": "favourite",
+          "list": "level2",
+          "note": "(AmE favorite)"
+        }
+      ]
+    },
+    {
+      "id": "qualities",
+      "title": "难易和状态",
+      "order": 32,
+      "list": "level2",
+      "words": [
+        {
+          "en": "slow",
+          "zh": "慢的",
+          "official": "slow",
+          "list": "level2"
+        },
+        {
+          "en": "fast",
+          "zh": "快的",
+          "official": "fast",
+          "list": "level2"
+        },
+        {
+          "en": "easy",
+          "zh": "容易的",
+          "official": "easy",
+          "list": "level2"
+        },
+        {
+          "en": "difficult",
+          "zh": "难的",
+          "official": "difficult",
+          "list": "level2"
+        },
+        {
+          "en": "wrong",
+          "zh": "错误的",
+          "official": "wrong",
+          "list": "level2"
+        },
+        {
+          "en": "early",
+          "zh": "早的",
+          "official": "early",
+          "list": "level2"
+        },
+        {
+          "en": "late",
+          "zh": "晚的",
+          "official": "late",
+          "list": "level2"
+        },
+        {
+          "en": "hard",
+          "zh": "努力的；困难的",
+          "official": "hard",
+          "list": "level2"
+        },
+        {
+          "en": "far",
+          "zh": "远的",
+          "official": "far",
+          "list": "level2"
+        },
+        {
+          "en": "free",
+          "zh": "空闲的；免费的",
+          "official": "free",
+          "list": "level2"
+        },
+        {
+          "en": "safe",
+          "zh": "安全的",
+          "official": "safe",
+          "list": "level2"
+        },
+        {
+          "en": "well",
+          "zh": "好；好地",
+          "official": "well",
+          "list": "level2"
+        },
+        {
+          "en": "sure",
+          "zh": "当然；确定",
+          "official": "sure",
+          "list": "level2"
+        },
+        {
+          "en": "wonderful",
+          "zh": "极好的",
+          "official": "wonderful",
+          "list": "level2"
+        },
+        {
+          "en": "interesting",
+          "zh": "有趣的",
+          "official": "interesting",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "问一问",
+      "order": 33,
+      "list": "level2",
+      "words": [
+        {
+          "en": "what",
+          "zh": "什么",
+          "official": "what",
+          "list": "level2"
+        },
+        {
+          "en": "who",
+          "zh": "谁",
+          "official": "who",
+          "list": "level2"
+        },
+        {
+          "en": "where",
+          "zh": "在哪里",
+          "official": "where",
+          "list": "level2"
+        },
+        {
+          "en": "when",
+          "zh": "什么时候",
+          "official": "when",
+          "list": "level2"
+        },
+        {
+          "en": "why",
+          "zh": "为什么",
+          "official": "why",
+          "list": "level2"
+        },
+        {
+          "en": "how",
+          "zh": "怎样",
+          "official": "how",
+          "list": "level2"
+        },
+        {
+          "en": "which",
+          "zh": "哪一个",
+          "official": "which",
+          "list": "level2"
+        },
+        {
+          "en": "whose",
+          "zh": "谁的",
+          "official": "whose",
+          "list": "level2"
+        },
+        {
+          "en": "question",
+          "zh": "问题",
+          "official": "question",
+          "list": "level2"
+        },
+        {
+          "en": "idea",
+          "zh": "主意",
+          "official": "idea",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "determiners",
+      "title": "指示和数量",
+      "order": 34,
+      "list": "level2",
+      "words": [
+        {
+          "en": "a",
+          "zh": "一个",
+          "official": "a/an",
+          "list": "level2"
+        },
+        {
+          "en": "an",
+          "zh": "一个",
+          "official": "a/an",
+          "list": "level2"
+        },
+        {
+          "en": "the",
+          "zh": "这；那（定冠词）",
+          "official": "the",
+          "list": "level2"
+        },
+        {
+          "en": "this",
+          "zh": "这个",
+          "official": "this",
+          "list": "level2"
+        },
+        {
+          "en": "that",
+          "zh": "那个",
+          "official": "that",
+          "list": "level2"
+        },
+        {
+          "en": "these",
+          "zh": "这些",
+          "official": "these",
+          "list": "level2"
+        },
+        {
+          "en": "those",
+          "zh": "那些",
+          "official": "those",
+          "list": "level2"
+        },
+        {
+          "en": "some",
+          "zh": "一些",
+          "official": "some",
+          "list": "level2"
+        },
+        {
+          "en": "any",
+          "zh": "任何",
+          "official": "any",
+          "list": "level2"
+        },
+        {
+          "en": "all",
+          "zh": "全部",
+          "official": "all",
+          "list": "level2"
+        },
+        {
+          "en": "much",
+          "zh": "很多",
+          "official": "much",
+          "list": "level2"
+        },
+        {
+          "en": "many",
+          "zh": "许多",
+          "official": "many",
+          "list": "level2"
+        },
+        {
+          "en": "every",
+          "zh": "每个",
+          "official": "every",
+          "list": "level2"
+        },
+        {
+          "en": "lot",
+          "zh": "许多",
+          "official": "lot",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "function-link",
+      "title": "连接词和介词（一）",
+      "order": 35,
+      "list": "level2",
+      "words": [
+        {
+          "en": "and",
+          "zh": "和",
+          "official": "and",
+          "list": "level2"
+        },
+        {
+          "en": "but",
+          "zh": "但是",
+          "official": "but",
+          "list": "level2"
+        },
+        {
+          "en": "or",
+          "zh": "或者",
+          "official": "or",
+          "list": "level2"
+        },
+        {
+          "en": "because",
+          "zh": "因为",
+          "official": "because",
+          "list": "level2"
+        },
+        {
+          "en": "so",
+          "zh": "所以；这么",
+          "official": "so",
+          "list": "level2"
+        },
+        {
+          "en": "of",
+          "zh": "……的",
+          "official": "of",
+          "list": "level2"
+        },
+        {
+          "en": "in",
+          "zh": "在……里",
+          "official": "in",
+          "list": "level2"
+        },
+        {
+          "en": "on",
+          "zh": "在……上",
+          "official": "on",
+          "list": "level2"
+        },
+        {
+          "en": "at",
+          "zh": "在",
+          "official": "at",
+          "list": "level2"
+        },
+        {
+          "en": "to",
+          "zh": "到；向",
+          "official": "to",
+          "list": "level2"
+        },
+        {
+          "en": "from",
+          "zh": "从",
+          "official": "from",
+          "list": "level2"
+        },
+        {
+          "en": "for",
+          "zh": "为了",
+          "official": "for",
+          "list": "level2"
+        },
+        {
+          "en": "with",
+          "zh": "和……一起",
+          "official": "with",
+          "list": "level2"
+        },
+        {
+          "en": "by",
+          "zh": "乘；被",
+          "official": "by",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "function-prep",
+      "title": "介词和位置词",
+      "order": 36,
+      "list": "level2",
+      "words": [
+        {
+          "en": "about",
+          "zh": "关于",
+          "official": "about",
+          "list": "level2"
+        },
+        {
+          "en": "after",
+          "zh": "在……之后",
+          "official": "after",
+          "list": "level2"
+        },
+        {
+          "en": "before",
+          "zh": "在……之前",
+          "official": "before",
+          "list": "level2"
+        },
+        {
+          "en": "behind",
+          "zh": "在后面",
+          "official": "behind",
+          "list": "level2"
+        },
+        {
+          "en": "beside",
+          "zh": "在旁边",
+          "official": "beside",
+          "list": "level2"
+        },
+        {
+          "en": "between",
+          "zh": "在……之间",
+          "official": "between",
+          "list": "level2"
+        },
+        {
+          "en": "under",
+          "zh": "在……下面",
+          "official": "under",
+          "list": "level2"
+        },
+        {
+          "en": "over",
+          "zh": "在……上方",
+          "official": "over",
+          "list": "level2"
+        },
+        {
+          "en": "up",
+          "zh": "向上",
+          "official": "up",
+          "list": "level2"
+        },
+        {
+          "en": "down",
+          "zh": "向下",
+          "official": "down",
+          "list": "level2"
+        },
+        {
+          "en": "out",
+          "zh": "出去",
+          "official": "out",
+          "list": "level2"
+        },
+        {
+          "en": "off",
+          "zh": "离开；关掉",
+          "official": "off",
+          "list": "level2"
+        },
+        {
+          "en": "near",
+          "zh": "靠近",
+          "official": "near",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "function-adv",
+      "title": "常用副词",
+      "order": 37,
+      "list": "level2",
+      "words": [
+        {
+          "en": "here",
+          "zh": "这里",
+          "official": "here",
+          "list": "level2"
+        },
+        {
+          "en": "there",
+          "zh": "那里",
+          "official": "there",
+          "list": "level2"
+        },
+        {
+          "en": "now",
+          "zh": "现在",
+          "official": "now",
+          "list": "level2"
+        },
+        {
+          "en": "then",
+          "zh": "然后",
+          "official": "then",
+          "list": "level2"
+        },
+        {
+          "en": "ago",
+          "zh": "以前",
+          "official": "ago",
+          "list": "level2"
+        },
+        {
+          "en": "again",
+          "zh": "再一次",
+          "official": "again",
+          "list": "level2"
+        },
+        {
+          "en": "always",
+          "zh": "总是",
+          "official": "always",
+          "list": "level2"
+        },
+        {
+          "en": "often",
+          "zh": "经常",
+          "official": "often",
+          "list": "level2"
+        },
+        {
+          "en": "sometimes",
+          "zh": "有时",
+          "official": "sometimes",
+          "list": "level2"
+        },
+        {
+          "en": "never",
+          "zh": "从不",
+          "official": "never",
+          "list": "level2"
+        },
+        {
+          "en": "also",
+          "zh": "也",
+          "official": "also",
+          "list": "level2"
+        },
+        {
+          "en": "too",
+          "zh": "也；太",
+          "official": "too",
+          "list": "level2"
+        },
+        {
+          "en": "very",
+          "zh": "非常",
+          "official": "very",
+          "list": "level2"
+        },
+        {
+          "en": "not",
+          "zh": "不",
+          "official": "not",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "function-modals",
+      "title": "能愿词",
+      "order": 38,
+      "list": "level2",
+      "words": [
+        {
+          "en": "can",
+          "zh": "能",
+          "official": "can",
+          "list": "level2"
+        },
+        {
+          "en": "may",
+          "zh": "可以",
+          "official": "may",
+          "list": "level2"
+        },
+        {
+          "en": "must",
+          "zh": "必须",
+          "official": "must",
+          "list": "level2"
+        },
+        {
+          "en": "should",
+          "zh": "应该",
+          "official": "should",
+          "list": "level2"
+        },
+        {
+          "en": "will",
+          "zh": "将要",
+          "official": "will",
+          "list": "level2"
+        },
+        {
+          "en": "do",
+          "zh": "做",
+          "official": "do",
+          "list": "level2"
+        },
+        {
+          "en": "have",
+          "zh": "有",
+          "official": "have",
+          "list": "level2",
+          "note": "(has)"
+        },
+        {
+          "en": "be",
+          "zh": "是",
+          "official": "be",
+          "list": "level2",
+          "note": "(am, is, are)"
+        },
+        {
+          "en": "let",
+          "zh": "让",
+          "official": "let",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "positions",
+      "title": "位置和顺序",
+      "order": 39,
+      "list": "level2",
+      "words": [
+        {
+          "en": "left",
+          "zh": "左边",
+          "official": "left",
+          "list": "level2"
+        },
+        {
+          "en": "right",
+          "zh": "右边；对的",
+          "official": "right",
+          "list": "level2"
+        },
+        {
+          "en": "front",
+          "zh": "前面",
+          "official": "front",
+          "list": "level2"
+        },
+        {
+          "en": "back",
+          "zh": "后面；回来",
+          "official": "back",
+          "list": "level2"
+        },
+        {
+          "en": "top",
+          "zh": "顶部",
+          "official": "top",
+          "list": "level2"
+        },
+        {
+          "en": "middle",
+          "zh": "中间",
+          "official": "middle",
+          "list": "level2"
+        },
+        {
+          "en": "next",
+          "zh": "下一个",
+          "official": "next",
+          "list": "level2"
+        },
+        {
+          "en": "last",
+          "zh": "上一个；最后的",
+          "official": "last",
+          "list": "level2"
+        },
+        {
+          "en": "half",
+          "zh": "一半",
+          "official": "half",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "工作和称呼",
+      "order": 40,
+      "list": "level2",
+      "words": [
+        {
+          "en": "doctor",
+          "zh": "医生",
+          "official": "doctor",
+          "list": "level2"
+        },
+        {
+          "en": "nurse",
+          "zh": "护士",
+          "official": "nurse",
+          "list": "level2"
+        },
+        {
+          "en": "farmer",
+          "zh": "农民",
+          "official": "farmer",
+          "list": "level2"
+        },
+        {
+          "en": "driver",
+          "zh": "司机",
+          "official": "driver",
+          "list": "level2"
+        },
+        {
+          "en": "worker",
+          "zh": "工人",
+          "official": "worker",
+          "list": "level2"
+        },
+        {
+          "en": "police",
+          "zh": "警察",
+          "official": "police",
+          "list": "level2"
+        },
+        {
+          "en": "astronaut",
+          "zh": "宇航员",
+          "official": "astronaut",
+          "list": "level2"
+        },
+        {
+          "en": "job",
+          "zh": "工作",
+          "official": "job",
+          "list": "level2"
+        },
+        {
+          "en": "work",
+          "zh": "工作",
+          "official": "work",
+          "list": "level2"
+        },
+        {
+          "en": "Mr",
+          "zh": "先生",
+          "official": "Mr",
+          "list": "level2",
+          "note": "(AmE Mr.)"
+        },
+        {
+          "en": "Mrs",
+          "zh": "太太",
+          "official": "Mrs",
+          "list": "level2",
+          "note": "(AmE Mrs.)"
+        },
+        {
+          "en": "Ms",
+          "zh": "女士",
+          "official": "Ms",
+          "list": "level2",
+          "note": "(AmE Ms.)"
+        },
+        {
+          "en": "Miss",
+          "zh": "小姐",
+          "official": "Miss",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "title": "自然",
+      "order": 41,
+      "list": "level2",
+      "words": [
+        {
+          "en": "tree",
+          "zh": "树",
+          "official": "tree",
+          "list": "level2"
+        },
+        {
+          "en": "flower",
+          "zh": "花",
+          "official": "flower",
+          "list": "level2"
+        },
+        {
+          "en": "grass",
+          "zh": "草",
+          "official": "grass",
+          "list": "level2"
+        },
+        {
+          "en": "plant",
+          "zh": "植物",
+          "official": "plant",
+          "list": "level2"
+        },
+        {
+          "en": "moon",
+          "zh": "月亮",
+          "official": "moon",
+          "list": "level2"
+        },
+        {
+          "en": "star",
+          "zh": "星星",
+          "official": "star",
+          "list": "level2"
+        },
+        {
+          "en": "earth",
+          "zh": "地球",
+          "official": "earth",
+          "list": "level2"
+        },
+        {
+          "en": "air",
+          "zh": "空气",
+          "official": "air",
+          "list": "level2"
+        },
+        {
+          "en": "fire",
+          "zh": "火",
+          "official": "fire",
+          "list": "level2"
+        },
+        {
+          "en": "space",
+          "zh": "太空；空间",
+          "official": "space",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "daily-toys",
+      "title": "玩具和用品",
+      "order": 42,
+      "list": "level2",
+      "words": [
+        {
+          "en": "box",
+          "zh": "盒子",
+          "official": "box",
+          "list": "level2"
+        },
+        {
+          "en": "cup",
+          "zh": "杯子",
+          "official": "cup",
+          "list": "level2"
+        },
+        {
+          "en": "glass",
+          "zh": "玻璃杯",
+          "official": "glass",
+          "list": "level2"
+        },
+        {
+          "en": "ball",
+          "zh": "球",
+          "official": "ball",
+          "list": "level2"
+        },
+        {
+          "en": "toy",
+          "zh": "玩具",
+          "official": "toy",
+          "list": "level2"
+        },
+        {
+          "en": "doll",
+          "zh": "玩具娃娃",
+          "official": "doll",
+          "list": "level2"
+        },
+        {
+          "en": "kite",
+          "zh": "风筝",
+          "official": "kite",
+          "list": "level2"
+        },
+        {
+          "en": "card",
+          "zh": "卡片",
+          "official": "card",
+          "list": "level2"
+        },
+        {
+          "en": "gift",
+          "zh": "礼物",
+          "official": "gift",
+          "list": "level2"
+        },
+        {
+          "en": "candle",
+          "zh": "蜡烛",
+          "official": "candle",
+          "list": "level2"
+        },
+        {
+          "en": "fan",
+          "zh": "风扇；迷",
+          "official": "fan",
+          "list": "level2"
+        },
+        {
+          "en": "robot",
+          "zh": "机器人",
+          "official": "robot",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "daily-info",
+      "title": "信息用品",
+      "order": 43,
+      "list": "level2",
+      "words": [
+        {
+          "en": "photo",
+          "zh": "照片",
+          "official": "photo",
+          "list": "level2",
+          "note": "(=photograph)"
+        },
+        {
+          "en": "picture",
+          "zh": "图画",
+          "official": "picture",
+          "list": "level2"
+        },
+        {
+          "en": "phone",
+          "zh": "电话",
+          "official": "phone",
+          "list": "level2"
+        },
+        {
+          "en": "TV",
+          "zh": "电视",
+          "official": "TV",
+          "list": "level2",
+          "note": "(=television)"
+        },
+        {
+          "en": "email",
+          "zh": "电子邮件",
+          "official": "email",
+          "list": "level2"
+        },
+        {
+          "en": "Internet",
+          "zh": "互联网",
+          "official": "Internet",
+          "list": "level2"
+        },
+        {
+          "en": "map",
+          "zh": "地图",
+          "official": "map",
+          "list": "level2"
+        },
+        {
+          "en": "letter",
+          "zh": "信；字母",
+          "official": "letter",
+          "list": "level2"
+        },
+        {
+          "en": "word",
+          "zh": "单词",
+          "official": "word",
+          "list": "level2"
+        },
+        {
+          "en": "money",
+          "zh": "钱",
+          "official": "money",
+          "list": "level2"
+        },
+        {
+          "en": "umbrella",
+          "zh": "雨伞",
+          "official": "umbrella",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "actions-more-1",
+      "title": "更多动作（一）",
+      "order": 44,
+      "list": "level2",
+      "words": [
+        {
+          "en": "begin",
+          "zh": "开始",
+          "official": "begin",
+          "list": "level2"
+        },
+        {
+          "en": "bring",
+          "zh": "带来",
+          "official": "bring",
+          "list": "level2"
+        },
+        {
+          "en": "call",
+          "zh": "叫；打电话",
+          "official": "call",
+          "list": "level2"
+        },
+        {
+          "en": "cry",
+          "zh": "哭",
+          "official": "cry",
+          "list": "level2"
+        },
+        {
+          "en": "move",
+          "zh": "移动",
+          "official": "move",
+          "list": "level2"
+        },
+        {
+          "en": "turn",
+          "zh": "转；轮流",
+          "official": "turn",
+          "list": "level2"
+        },
+        {
+          "en": "use",
+          "zh": "使用",
+          "official": "use",
+          "list": "level2"
+        },
+        {
+          "en": "visit",
+          "zh": "参观；拜访",
+          "official": "visit",
+          "list": "level2"
+        },
+        {
+          "en": "travel",
+          "zh": "旅行",
+          "official": "travel",
+          "list": "level2"
+        },
+        {
+          "en": "live",
+          "zh": "住；生活",
+          "official": "live",
+          "list": "level2"
+        },
+        {
+          "en": "feel",
+          "zh": "感觉",
+          "official": "feel",
+          "list": "level2"
+        },
+        {
+          "en": "meet",
+          "zh": "遇见",
+          "official": "meet",
+          "list": "level2"
+        },
+        {
+          "en": "share",
+          "zh": "分享",
+          "official": "share",
+          "list": "level2"
+        }
+      ]
+    },
+    {
+      "id": "actions-more-2",
+      "title": "更多动作（二）",
+      "order": 45,
+      "list": "level2",
+      "words": [
+        {
+          "en": "sell",
+          "zh": "卖",
+          "official": "sell",
+          "list": "level2"
+        },
+        {
+          "en": "hurry",
+          "zh": "赶紧",
+          "official": "hurry",
+          "list": "level2"
+        },
+        {
+          "en": "hurt",
+          "zh": "受伤；疼",
+          "official": "hurt",
+          "list": "level2"
+        },
+        {
+          "en": "keep",
+          "zh": "保持",
+          "official": "keep",
+          "list": "level2"
+        },
+        {
+          "en": "show",
+          "zh": "展示",
+          "official": "show",
+          "list": "level2"
+        },
+        {
+          "en": "win",
+          "zh": "赢",
+          "official": "win",
+          "list": "level2"
+        },
+        {
+          "en": "wish",
+          "zh": "希望；祝福",
+          "official": "wish",
+          "list": "level2"
+        },
+        {
+          "en": "worry",
+          "zh": "担心",
+          "official": "worry",
+          "list": "level2"
+        },
+        {
+          "en": "exercise",
+          "zh": "锻炼；练习",
+          "official": "exercise",
+          "list": "level2"
+        },
+        {
+          "en": "chore",
+          "zh": "家务",
+          "official": "chore",
+          "list": "level2"
+        },
+        {
+          "en": "song",
+          "zh": "歌曲",
+          "official": "song",
+          "list": "level2"
+        },
+        {
+          "en": "story",
+          "zh": "故事",
+          "official": "story",
+          "list": "level2"
+        }
+      ]
+    }
+  ]
+}
